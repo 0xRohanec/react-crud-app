@@ -1,16 +1,173 @@
-# React + Vite
+# 🧩 React CRUD Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **CRUD (Create, Read, Update, Delete)** web app built with **ReactJS**, **Axios**, **React Router v6**, and **JSON Server** for backend simulation.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- ➕ Create a new user  
+- 📋 View all users  
+- ✏️ Edit user details  
+- ❌ Delete user  
+- 🎨 Clean UI with toast notifications  
+- ⚡ Fast API calls using Axios  
+- 💾 JSON Server used as mock backend
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Frontend | Backend | Styling | Others |
+|-----------|----------|----------|---------|
+| ReactJS | JSON Server | CSS | React Hot Toast, Axios, React Icons |
+
+---
+
+## 🧰 Installation & Setup
+
+Follow these steps to run the app locally 👇
+
+### 1️⃣ Clone this repository
+```bash
+git clone https://github.com/<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+2️⃣ Install dependencies
+bash
+Copy code
+npm install
+3️⃣ Run the mock backend (JSON Server)
+bash
+Copy code
+npx json-server --watch backend/data.json --port 4000
+This runs a local REST API at: http://localhost:4000/student
+
+4️⃣ Start the React app
+bash
+Copy code
+npm run dev
+Then open your browser at:
+👉 http://localhost:5173/ (or whatever port Vite uses)
+
+🧩 Project Structure
+css
+Copy code
+src/
+├── App.jsx
+├── Layout.jsx
+├── CreateUser.jsx
+├── EditUser.jsx
+├── User.jsx
+├── NotFound.jsx
+├── Main.jsx
+├── App.css
+Backend:
+
+kotlin
+Copy code
+backend/
+└── data.json
+🧪 Example JSON Data
+json
+Copy code
+{
+  "student": [
+    {
+      "id": 1,
+      "fname": "Rohan Kumar",
+      "email": "rohan@gmail.com"
+    }
+  ]
+}
+💬 Notes
+Make sure axios requests in your components match the backend port (4000 by default).
+
+You can modify routes or styling easily.
+
+This app is beginner-friendly and easy to extend with authentication or database integration.# 🧩 React CRUD Application
+
+A simple and responsive **CRUD (Create, Read, Update, Delete)** web app built with **ReactJS**, **Axios**, **React Router v6**, and **JSON Server** for backend simulation.
+
+---
+
+## 🚀 Features
+
+- ➕ Create a new user  
+- 📋 View all users  
+- ✏️ Edit user details  
+- ❌ Delete user  
+- 🎨 Clean UI with toast notifications  
+- ⚡ Fast API calls using Axios  
+- 💾 JSON Server used as mock backend
+
+---
+
+## 🧠 Tech Stack
+
+| Frontend | Backend | Styling | Others |
+|-----------|----------|----------|---------|
+| ReactJS | JSON Server | CSS | React Hot Toast, Axios, React Icons |
+
+---
+
+## 🧰 Installation & Setup
+
+Follow these steps to run the app locally 👇
+
+### 1️⃣ Clone this repository
+```bash
+git clone https://github.com/<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+2️⃣ Install dependencies
+bash
+Copy code
+npm install
+3️⃣ Run the mock backend (JSON Server)
+bash
+Copy code
+npx json-server --watch backend/data.json --port 4000
+This runs a local REST API at: http://localhost:4000/student
+
+4️⃣ Start the React app
+bash
+Copy code
+npm run dev
+Then open your browser at:
+👉 http://localhost:5173/ (or whatever port Vite uses)
+
+🧩 Project Structure
+css
+Copy code
+src/
+├── App.jsx
+├── Layout.jsx
+├── CreateUser.jsx
+├── EditUser.jsx
+├── User.jsx
+├── NotFound.jsx
+├── Main.jsx
+├── App.css
+Backend:
+
+kotlin
+Copy code
+backend/
+└── data.json
+🧪 Example JSON Data
+json
+Copy code
+{
+  "student": [
+    {
+      "id": 1,
+      "fname": "Rohan Kumar",
+      "email": "rohan@gmail.com"
+    }
+  ]
+}
+💬 Notes
+Make sure axios requests in your components match the backend port (4000 by default).
+
+You can modify routes or styling easily.
+
+This app is beginner-friendly and easy to extend with authentication or database integration.
