@@ -1,0 +1,19 @@
+{
+  "student": [
+    {
+      "id": "6524",
+      "fname": "Gaytri",
+      "email": "gaytri@gmail.com"
+    },
+    {
+      "id": "4ad0",
+      "fname": "Sandeep",
+      "email": "sandeep@gmail.com"
+    },
+    {
+      "id": "681e",
+      "fname": "Ritik",
+      "email": "ritik@gmail.com"
+    }
+  ]
+}
