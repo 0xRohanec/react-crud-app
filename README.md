@@ -31,22 +31,22 @@ Follow these steps to run the app locally 👇
 ### 1️⃣ Clone this repository
 
 git clone https://github.com/0xRohanec/react-crud-app.git
-cd <react-crud-app>
-2️⃣ Install dependencies
+cd react-crud-app
+### 2️⃣ Install dependencies
 
 npm install
-3️⃣ Run the mock backend (JSON Server)
+### 3️⃣ Run the mock backend (JSON Server)
 
 npx json-server --watch backend/data.json --port 4000
 This runs a local REST API at: http://localhost:4000/student
 
-4️⃣ Start the React app
+### 4️⃣ Start the React app
 
 npm run dev
 Then open your browser at:
 👉 http://localhost:5173/ (or whatever port Vite uses)
 
-🧩 Project Structure
+### 🧩 Project Structure
 
 src/
 ├── App.jsx
@@ -57,7 +57,7 @@ src/
 ├── NotFound.jsx
 ├── Main.jsx
 ├── App.css
-Backend:
+### Backend:
 
 
 backend/
