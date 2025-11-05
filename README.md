@@ -48,31 +48,31 @@ Then open your browser at:
 
 ### 🧩 Project Structure
 
--src/
--├── App.jsx
--├── Layout.jsx
--├── CreateUser.jsx
--├── EditUser.jsx
--├── User.jsx
--├── NotFound.jsx
--├── Main.jsx
--├── App.css
+src/
+├── App.jsx
+├── Layout.jsx
+├── CreateUser.jsx
+├── EditUser.jsx
+├── User.jsx
+├── NotFound.jsx
+├── Main.jsx
+├── App.css
 ### Backend:
 
 
--backend/
--└── data.json
+backend/
+└── data.json
 🧪 Example JSON Data
 
--{
--  "student": [
--    {
--      "id": 1,
--      "fname": "Rohan Kumar",
--      "email": "rohan@gmail.com"
--    }
--  ]
--}
+{
+  "student": [
+    {
+      "id": 1,
+      "fname": "Rohan Kumar",
+      "email": "rohan@gmail.com"
+    }
+  ]
+}
 💬 Notes
 Make sure axios requests in your components match the backend port (4000 by default).
 
